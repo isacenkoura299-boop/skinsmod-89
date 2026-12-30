@@ -1,0 +1,6 @@
+{
+  "required": true,
+  "package": "dev.dazex.skinsmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["TextureManagerMixin"]
+}
